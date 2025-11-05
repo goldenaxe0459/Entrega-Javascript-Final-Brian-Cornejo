@@ -1,44 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- JS -->
     <script defer src="./js/main.js"></script>
-    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/agendarturno.js"></script>
+    <link rel="stylesheet" href="./css/style.css" />
     <title>Brian Cornejo</title>
-</head>
-<body id="body">
-    <h1>Turno Clinico</h1>
+  </head>
+  <body id="body">
+    <h1>Clinica Privada 86</h1>
+    <h2>Para solicitar un turno complete el siguiente formulario</h2>
     <form id="formTurno1">
-        <h2>Inserte sus datos</h2>
-    <div id="turnoDni">Dni</div>
-    <input type="number" id="input1">
-    <div id="turnoNombre">Nombre</div>
-    <input type="text" id="input2">
-    <div id="turnoApellido">Apellido</div>
-    <input type="text" id="input3">
-    <div id="turnoEdad">Edad</div>
-    <input type="number" id="input4">
+      <div id="turnoDni">Dni</div>
+      <input type="text" maxlength="8" id="input1" />
+      <div id="turnoNombre">Nombre</div>
+      <input type="text" maxlength="40" id="input2" />
+      <div id="turnoApellido">Apellido</div>
+      <input type="text" maxlength="25" id="input3" />
+      <div id="turnoEdad">Edad</div>
+      <input type="text" maxlength="2" id="input4" />
     </form>
     <form id="formTurno2">
-        <h2>Inserte su turno</h2>
-    <div id="turnoMes">Mes</div>
-    <input type="text" id="input5">
-    <div id="turnoFecha">Fecha</div>
-    <input type="number" id="input6">
-    <div id="turnoHora">Hora</div>
-    <input type="number" id="input7">
+      <br />
+      <div id="turnoEspecialista">Especialista</div>
+      <select id="input5">
+        <option value="">Seleccionar Especialista</option>
+      </select>
+      <div id="turnoFecha">Fecha</div>
+      <input type="date" id="input6" />
+      <div id="turnoHora">Hora</div>
+      <select id="input7">
+        <option value="">Seleccionar hora</option>
+      </select>
     </form>
-    <br>
-    <br>
+    <br />
+    <br />
     <section id="botones">
-    <div><button type="button" id="agendar-turno">Agendar Turno</button></div>
-    <br>
-    <div><button type="button" id="eliminar-turnos">Eliminar Turnos</button></div>
+      <div><button type="button" id="agendar-turno">Agendar Turno</button></div>
+      <br />
     </section>
-    <br>
+    <br />
     <div id="agendarContainer"></div>
-    </form>
-</body>
+    <!-- SWEETALERT -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
 </html>
